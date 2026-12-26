@@ -1,6 +1,6 @@
 # Daftari
 
-A small Flutter notebook for Android. Write pages, change the date on any page, and edit or delete saved pages. Everything is stored locally in SQLite; the app does not need an internet connection.
+A small, English-language Flutter notebook for Android. Search saved pages, see their page numbers, and move between pages in the single-page editor. Changes autosave locally, and you can still save manually, change a page's date, or delete a page. All entries are stored in SQLite on the device, so the app works offline and does not sync data to a server.
 
 ## Build an APK with GitHub
 
